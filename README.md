@@ -41,7 +41,7 @@ macos    | -force_load <library>
 
 ## Add
 
-Use [mulle-sde](//github.com/mulle-sde) to add mulle-atexit to your project:
+Use [mulle-sde](https://mulle-sde.github.io/) to add mulle-atexit to your project:
 
 ``` sh
 mulle-sde add github:mulle-core/mulle-atexit
@@ -60,14 +60,14 @@ Add `-isystem src/mulle-core` to your `CFLAGS` and compile all the sources that 
 
 ## Install
 
-Use [mulle-sde](//github.com/mulle-sde) to build and install mulle-atexit and all dependencies:
+Use [mulle-sde](https://mulle-sde.github.io/) to build and install mulle-atexit and all dependencies:
 
 ``` sh
 mulle-sde install --prefix /usr/local \
    https://github.com/mulle-core/mulle-atexit/archive/latest.tar.gz
 ```
 
-### Legacy Installation
+### Manual Installation
 
 #### Requirements
 
