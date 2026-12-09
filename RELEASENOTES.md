@@ -2,15 +2,13 @@
 
 
 
+* Point mulle-sde links in README to https://mulle-sde.github.io/
+* Rename the "Legacy Installation" section to "Manual Installation"
 
 
 
-
-
-
-
-
-* Windows DllMain is now compiled under the correct `MULLE__CORE__ALL__LOAD_BUILD` guard
+* update AGENTS.md with a situation-to-command map, coding conventions and build/memory rules
+* point generated add/install documentation at the new mulle-sde website
 
 ## 0.2.0
 
