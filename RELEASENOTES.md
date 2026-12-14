@@ -1,6 +1,11 @@
 ### 0.2.1
 
 
+* Skip dependency resolution when ``LINK_PHASE`` is off, so a parallel multi-phase craft no longer aborts with `"MULLE__FOO__LIBRARY` was not found" before dependency libraries exist
+* Clear ``LIBRARY_COMPILE_TARGET`` and ``LIBRARY_LINK_TARGET`` for header-only (INTERFACE) libraries, so callers can distinguish them and avoid personalizing a nonexistent target
+
+
+
 
 * Point mulle-sde links in README to https://mulle-sde.github.io/
 * Rename the "Legacy Installation" section to "Manual Installation"
